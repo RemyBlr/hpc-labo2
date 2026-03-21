@@ -1,10 +1,10 @@
-# Rapport labo2
+# Rapport labo2
 
 Je met juste les commandes que j'ai pu faire sur les machines avant d'avoir une erreur "unsupported processor".
 
 ## Commandes
 
-`likwid-topology``
+`likwid-topology`
 
 ```
 --------------------------------------------------------------------------------
@@ -109,7 +109,7 @@ Stores per update:      4294967295
 
 ---
 
-`likwid-bench -t peakflops -W N:20kB:1``
+`likwid-bench -t peakflops -W N:20kB:1`
 
 ```
 Allocate: Process running on core 0 (Domain N) - Vector length 2500/20000 Offset 0 Alignment 512
@@ -146,7 +146,7 @@ Stores per update:      4294967295
 
 ---
 
-`likwid-perfctr -e | grep -E "FP_ARITH|CAS_COUNT|PMC|MBOX"``
+`likwid-perfctr -e | grep -E "FP_ARITH|CAS_COUNT|PMC|MBOX"`
 
 ```
 PMC0, Core-local general purpose counters, EDGEDETECT|THRESHOLD|INVERT|KERNEL|IN_TRANSACTION
@@ -176,7 +176,7 @@ GENERIC_EVENT, 0x0, 0x0, TMP0|PWR0|PWR1|PWR2|PWR3|PWR4|VTG0|FIXC0|FIXC1|FIXC2|FI
 
 ---
 
-`ls $(dirname $(which likwid-perfctr))/../share/likwid/perfgroups/``
+`ls (dirname(dirname (which likwid-perfctr))/../share/likwid/perfgroups/`
 
 ```
 arm64fx  arm8_tx2   broadwellD   core2     haswellEP  interlagos   k10     knl        nvidia_gpu_cc_ge_7  phi     RKL          sandybridgeEP  skylakeX  westmereEX  zen3
